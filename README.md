@@ -226,7 +226,7 @@ Ripe：“为什么不能全都要？”
 
 ### 连接与学习
 
-* **Discord：** [加入社区](https://discord.gg/hightop)——获取帮助、分享策略并结识其他用户。
+* **Discord：** [加入社区](https://discord.gg/Y6PWmndNaC)——获取帮助、分享策略并结识其他用户。
 * **Twitter/X：** [@ripe_dao](https://x.com/ripe_dao)——最新动态和公告。
 * **博客：** [Medium](https://medium.com/ripe-finance)——深度文章和协议洞察。
 * **GitHub：** [ripe-foundation](https://github.com/Ripe-Foundation/ripe-protocol)——开源代码与开发。
