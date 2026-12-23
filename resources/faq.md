@@ -237,7 +237,7 @@ Ripe 按优先顺序检查[价格源](../core-protocol/06-price-oracles.md)，�
 ### 在哪里可以了解更多？
 
 * [**文档**](../)：完整指南。
-* [**Discord**](https://discord.gg/hightop)：活跃社区和团队支持。
+* [**Discord**](https://discord.gg/Y6PWmndNaC)：活跃社区和团队支持。
 * [**Twitter**](https://x.com/ripe_dao)：协议动态和公告。
 * [**GitHub**](https://github.com/Ripe-Foundation/ripe-protocol)：开源代码和开发。
 * [**主页**](https://www.ripe.finance/)：Ripe 官网。
