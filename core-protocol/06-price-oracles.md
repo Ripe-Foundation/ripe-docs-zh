@@ -126,11 +126,11 @@ Ripe 会按顺序检查治理启用的每个来源。主来源失效？下一个
 
 _技术实现详情请参阅：_
 
-* [_Price Desk 技术文档_](https://ripe-finance.gitbook.io/ripe-developers/pricing/pricedesk) _— 按顺序进行价格路由_
-* [_Chainlink Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/chainlinkprices) _— Chainlink 集成_
-* [_Curve Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/curveprices) _— 基于 AMM 的定价和 GREEN 监控_
-* [_Pyth Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/pythprices) _— 高频预言机更新_
-* [_Stork Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/storkprices) _— 去中心化价格证明_
-* [_Blue Chip Yield Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/bluechipyieldprices) _— 收益代币估值_
-* [_RedStone Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/redstone) _— Chainlink 风格适配器，不同的数据网络_
-* [_Underscore Vault Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/undyvaultprices) _— ERC-4626 金库份额定价_
+* [_Price Desk 技术文档_](https://docs.ripe.finance/developers/pricing/pricedesk) _— 按顺序进行价格路由_
+* [_Chainlink Prices_](https://docs.ripe.finance/developers/pricing/chainlinkprices) _— Chainlink 集成_
+* [_Curve Prices_](https://docs.ripe.finance/developers/pricing/curveprices) _— 基于 AMM 的定价和 GREEN 监控_
+* [_Pyth Prices_](https://docs.ripe.finance/developers/pricing/pythprices) _— 高频预言机更新_
+* [_Stork Prices_](https://docs.ripe.finance/developers/pricing/storkprices) _— 去中心化价格证明_
+* [_Blue Chip Yield Prices_](https://docs.ripe.finance/developers/pricing/bluechipyieldprices) _— 收益代币估值_
+* [_RedStone Prices_](https://docs.ripe.finance/developers/pricing/redstone) _— Chainlink 风格适配器，不同的数据网络_
+* [_Underscore Vault Prices_](https://docs.ripe.finance/developers/pricing/undyvaultprices) _— ERC-4626 金库份额定价_

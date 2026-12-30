@@ -133,4 +133,4 @@ Ripe 改写了规则。您的权重 = 代币 × 锁定时间 × 锁定加成。�
 
 _锁定 RIPE。累积积分。拥有未来。_
 
-_技术实现详情请参阅_ [_RipeGov 技术文档_](https://ripe-finance.gitbook.io/ripe-developers/vaults/ripegov)_。_
+_技术实现详情请参阅_ [_RipeGov 技术文档_](https://docs.ripe.finance/developers/vaults/ripegov)_。_

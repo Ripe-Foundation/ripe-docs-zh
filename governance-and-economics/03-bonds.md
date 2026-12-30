@@ -140,4 +140,4 @@ Ripe 债券把您的稳定币变成协议自有资本。支付资金，按当前
 
 _请在 Ripe 应用中查看当前纪元状态并预览您的 RIPE 输出。_
 
-_技术实现详情请参阅_ [_BondRoom 技术文档_](https://ripe-finance.gitbook.io/ripe-developers/treasury/bondroom)_。_
+_技术实现详情请参阅_ [_BondRoom 技术文档_](https://docs.ripe.finance/developers/treasury/bondroom)_。_

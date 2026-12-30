@@ -106,4 +106,4 @@ Ripe 借款人每秒都在累积利息，每笔新贷款都要支付费用。sGR
 
 _准备开始赚取收益？请通过 Ripe Protocol 界面将 GREEN 转换为 sGREEN。_
 
-_技术实现详情请参阅_ [_SavingsGreen 技术文档_](https://ripe-finance.gitbook.io/ripe-developers/tokens/savingsgreen)_。_
+_技术实现详情请参阅_ [_SavingsGreen 技术文档_](https://docs.ripe.finance/developers/tokens/savingsgreen)_。_

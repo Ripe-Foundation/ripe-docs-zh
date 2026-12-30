@@ -81,4 +81,4 @@ Ripe 不是任何股票代币的发行方。不同发行方对产品的法律结
 
 ***
 
-_技术实现详情请参阅_ [_Price Desk_](https://ripe-finance.gitbook.io/ripe-developers/pricing/pricedesk) _和_ [_Chainlink Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/chainlinkprices) _文档。_
+_技术实现详情请参阅_ [_Price Desk_](https://docs.ripe.finance/developers/pricing/pricedesk) _和_ [_Chainlink Prices_](https://docs.ripe.finance/developers/pricing/chainlinkprices) _文档。_

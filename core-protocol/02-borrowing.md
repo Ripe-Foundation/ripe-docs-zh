@@ -194,4 +194,4 @@ GREEN 占比 70% 时的比例加成（基础利率的 100%）：+5%
 
 ***
 
-_技术实现详情请参阅_ [_Credit Engine 技术文档_](https://ripe-finance.gitbook.io/ripe-developers/core/creditengine)_。_
+_技术实现详情请参阅_ [_Credit Engine 技术文档_](https://docs.ripe.finance/developers/core/creditengine)_。_

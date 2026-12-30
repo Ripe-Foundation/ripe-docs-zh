@@ -132,4 +132,4 @@ Underscore 金库自行管理其 Ripe 仓位，包括去杠杆。它如何借款
 
 ***
 
-_技术实现详情请参阅_ [_Deleverage 技术文档_](https://ripe-finance.gitbook.io/ripe-developers/core/deleverage)_。_
+_技术实现详情请参阅_ [_Deleverage 技术文档_](https://docs.ripe.finance/developers/core/deleverage)_。_

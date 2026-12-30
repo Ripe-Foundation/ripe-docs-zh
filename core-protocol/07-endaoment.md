@@ -139,4 +139,4 @@ Endaoment 通过 [Underscore Protocol](https://underscore.finance/) 接入 DeFi�
 
 ***
 
-_技术实现详情请参阅_ [_Endaoment_](https://ripe-finance.gitbook.io/ripe-developers/treasury/endaoment) _和_ [_Endaoment PSM_](https://ripe-finance.gitbook.io/ripe-developers/treasury/endaomentpsm) _文档。_
+_技术实现详情请参阅_ [_Endaoment_](https://docs.ripe.finance/developers/treasury/endaoment) _和_ [_Endaoment PSM_](https://docs.ripe.finance/developers/treasury/endaomentpsm) _文档。_

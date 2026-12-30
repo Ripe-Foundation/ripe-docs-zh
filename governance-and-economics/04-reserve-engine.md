@@ -87,4 +87,4 @@ RIPE 从创建到到期线性归属，但在领取起点前不能领取任何部
 
 ***
 
-_技术实现详情请参阅_ [_技术文档_](https://ripe-finance.gitbook.io/ripe-developers)_。_
+_技术实现详情请参阅_ [_技术文档_](https://docs.ripe.finance/developers)_。_

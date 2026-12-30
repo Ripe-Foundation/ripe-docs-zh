@@ -249,4 +249,4 @@ Ripe 正是为这一刻而建：用代币化股票抵押借款，可以像使用
 
 ***
 
-_技术实现详情请参阅_ [_技术文档_](https://ripe-finance.gitbook.io/ripe-developers)_。_
+_技术实现详情请参阅_ [_技术文档_](https://docs.ripe.finance/developers)_。_

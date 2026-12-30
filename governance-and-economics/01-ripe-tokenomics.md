@@ -130,7 +130,7 @@ Ripe 大部分资金由建设者自行筹集。自团队开始[全职投入](htt
 
 每份合约都公开可查：总配额、计划、已领取与剩余数量，以及解锁日期都可在链上读取。治理可以冻结或取消合约；取消遵循上述悬崖期规则。
 
-_归属系统技术详情请参阅_ [_Contributor 合约文档_](https://ripe-finance.gitbook.io/ripe-developers/treasury/contributor)_。_
+_归属系统技术详情请参阅_ [_Contributor 合约文档_](https://docs.ripe.finance/developers/treasury/contributor)_。_
 
 ## RIPE 价值累积
 

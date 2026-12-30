@@ -292,4 +292,4 @@ GREEN 打破这些取舍。一个仓位，由您拥有的一切共同支持；�
 
 ***
 
-_技术实现详情请参阅_ [_GreenToken 技术文档_](https://ripe-finance.gitbook.io/ripe-developers/tokens/greentoken)_。_
+_技术实现详情请参阅_ [_GreenToken 技术文档_](https://docs.ripe.finance/developers/tokens/greentoken)_。_

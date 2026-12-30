@@ -44,7 +44,7 @@
 
 ## 开发者
 
-* [技术文档](https://ripe-finance.gitbook.io/ripe-developers)
-* [已部署合约](https://ripe-finance.gitbook.io/ripe-developers/deployments)
+* [技术文档](https://docs.ripe.finance/developers)
+* [已部署合约](https://docs.ripe.finance/developers/deployments)
 * [实时参数](https://params.ripe.finance)
 * [GitHub](https://github.com/Ripe-Foundation/ripe-protocol)

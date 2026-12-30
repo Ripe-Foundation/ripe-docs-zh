@@ -121,4 +121,4 @@ GREEN 本身不能存入，但在赎回（见下文）后会作为可领取资�
 
 _不要再旁观清算，开始拥有它们。_
 
-_技术实现详情请参阅_ [_StabilityPool 技术文档_](https://ripe-finance.gitbook.io/ripe-developers/core/stabilitypool)_。_
+_技术实现详情请参阅_ [_StabilityPool 技术文档_](https://docs.ripe.finance/developers/core/stabilitypool)_。_

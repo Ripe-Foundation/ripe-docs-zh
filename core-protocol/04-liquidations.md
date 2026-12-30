@@ -302,4 +302,4 @@ Ripe 只取让仓位恢复健康所需的部分，其余仍归您所有。但必
 
 ***
 
-_技术实现详情请参阅_ [_AuctionHouse_](https://ripe-finance.gitbook.io/ripe-developers/core/auctionhouse) _和_ [_CreditRedeem_](https://ripe-finance.gitbook.io/ripe-developers/core/creditredeem) _文档。_
+_技术实现详情请参阅_ [_AuctionHouse_](https://docs.ripe.finance/developers/core/auctionhouse) _和_ [_CreditRedeem_](https://docs.ripe.finance/developers/core/creditredeem) _文档。_

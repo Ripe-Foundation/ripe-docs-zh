@@ -272,4 +272,4 @@ RIPE 总释放量（示例中为每天 500 RIPE）
 
 ***
 
-_技术实现详情请参阅_ [_Lootbox 技术文档_](https://ripe-finance.gitbook.io/ripe-developers/treasury/lootbox)_。_
+_技术实现详情请参阅_ [_Lootbox 技术文档_](https://docs.ripe.finance/developers/treasury/lootbox)_。_

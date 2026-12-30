@@ -133,4 +133,4 @@ Ripe 按一比一保管股票代币：存入 10 枚，仓位记录 10 枚。用�
 
 ***
 
-_技术实现详情请参阅_ [_Teller 技术文档_](https://ripe-finance.gitbook.io/ripe-developers/core/teller)_。_
+_技术实现详情请参阅_ [_Teller 技术文档_](https://docs.ripe.finance/developers/core/teller)_。_
